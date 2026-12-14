@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEKORAIINII'S WEBSITE</title>
+    <meta name="description" content="this is nekoraiinii's website! all developed by yours truly.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--AYE IT'S A HEADER!!-->
+    <header class="site-header">
+        <nav>
+            <ul>
+                <li><a class="active" href="index.html">HOME/ABOUT</a></li>
+                <li><a href="projects.html">PROJECTS/PORTFOLIO</a></li>
+                <li><a href="commissions.html">COMMISSIONS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <button type="button" class="music-corner-btn" id="music-btn" aria-label="Toggle music" title="casette tape dream by sharou [bgm loop]">
+        <img src="MUSIC-ON.png" alt="music button" id="music-img">
+    </button>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="casette tape dream by sharou [bgm loop].mp3" type="audio/mpeg">
+    </audio>
+
+    <!--MAIN PAGE CONTENT GOES HERE-->
+    <main class="container">
+        <!--THE IMAGE BORDERS!!-->
+        <img src="1.png" alt="" class="corner corner-tl">
+        <img src="3.png" alt="" class="corner corner-tr">
+        <img src="4.png" alt="" class="corner corner-bl">
+        <img src="2.png" alt="" class="corner corner-br">
+
+        <div class="home-layout">
+            <!--TOP PROFILE ROW-->
+            <section class="profile-top">
+                <img src="KOU_NEW.png" alt="nekoraiinii icon" class="profile-img">
+                <div class="profile-meta">
+                    <img src="nekoraiinii.png" alt="NEKORAIINII" class="logo-img">
+                    <p class="profile-role">ARTIST/AUTHOUR</p>
+                        <div class="social-buttons">
+                            <a href="https://www.facebook.com/nekoraiinii.028/" class="button-1" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
+                            </a>
+
+                            <a href="https://x.com/nekoraiinii" class="button-2" aria-label="Twitter/X">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg>
+                            </a>
+
+                            <a href="https://www.instagram.com/nekoraiinii/" class="button-3" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+                            </a>
+
+                            <a href="https://discord.com/users/994921497456033803" class="button-4" aria-label="Discord">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
+                            </a>
+
+                            <a href="https://ko-fi.com/nekoraiinii" class="button-5" aria-label="Ko-fi">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.351 2.715c-2.7 0-4.986.025-6.83.26C2.078 3.285 0 5.154 0 8.61c0 3.506.182 6.13 1.585 8.493 1.584 2.701 4.233 4.182 7.662 4.182h.83c4.209 0 6.494-2.234 7.637-4a9.5 9.5 0 0 0 1.091-2.338C21.792 14.688 24 12.22 24 9.208v-.415c0-3.247-2.13-5.507-5.792-5.87-1.558-.156-2.65-.208-6.857-.208m0 1.947c4.208 0 5.09.052 6.571.182 2.624.311 4.13 1.584 4.13 4v.39c0 2.156-1.792 3.844-3.87 3.844h-.935l-.156.649c-.208 1.013-.597 1.818-1.039 2.546-.909 1.428-2.545 3.064-5.922 3.064h-.805c-2.571 0-4.831-.883-6.078-3.195-1.09-2-1.298-4.155-1.298-7.506 0-2.181.857-3.402 3.012-3.714 1.533-.233 3.559-.26 6.39-.26m6.547 2.287c-.416 0-.65.234-.65.546v2.935c0 .311.234.545.65.545 1.324 0 2.051-.754 2.051-2s-.727-2.026-2.052-2.026m-10.39.182c-1.818 0-3.013 1.48-3.013 3.142 0 1.533.858 2.857 1.949 3.897.727.701 1.87 1.429 2.649 1.896a1.47 1.47 0 0 0 1.507 0c.78-.467 1.922-1.195 2.623-1.896 1.117-1.039 1.974-2.364 1.974-3.897 0-1.662-1.247-3.142-3.039-3.142-1.065 0-1.792.545-2.338 1.298-.493-.753-1.246-1.298-2.312-1.298"/></svg>
+                            </a>
+
+                            <a href="https://www.webtoons.com/p/community/en/u/nekoraiinii028" class="button-6" aria-label="Webtoon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.023 15.26c.695 0 1.014-.404 1.014-1.051 0-.551-.308-1.01-.984-1.01-.58 0-.912.404-.912 1.016 0 .543.32 1.045.882 1.045zM10.135 15.447c.764 0 1.113-.443 1.113-1.154 0-.604-.338-1.109-1.082-1.109-.637 0-1.002.445-1.002 1.115 0 .597.352 1.148.971 1.148zM24 10.201l-3.15.029.83-9.686L1.958 3.605l1.686 6.248H0l3.734 11.488 8.713-1.283v3.396l10.113-4.641L24 10.201zm-9.104-3.594c0-.049.039-.092.088-.094l1.879-.125.446-.029c.524-.035 1.634.063 1.634 1.236 0 .83-.619 1.184-.619 1.184s.75.189.707 1.092c0 1.602-1.943 1.389-1.943 1.389l-.225-.006-1.908-.053a.089.089 0 0 1-.086-.09l.027-4.504zm-3.675.243c0-.047.039-.09.088-.092l3.064-.203a.08.08 0 0 1 .087.08v.943c0 .049-.039.09-.087.092l-1.9.08a.094.094 0 0 0-.088.09l-.005.394a.083.083 0 0 0 .086.084l1.646-.066a.082.082 0 0 1 .086.084l-.02 1.012a.089.089 0 0 1-.089.086h-1.63a.089.089 0 0 0-.088.088v.416c0 .047.039.088.088.088l1.87.033a.09.09 0 0 1 .087.09v.951a.084.084 0 0 1-.087.084l-3.063-.123a.09.09 0 0 1-.087-.09l.042-4.121zm-6.01.312l.975-.064a.101.101 0 0 1 .105.08l.458 2.205c.01.047.027.047.039 0l.576-2.281a.132.132 0 0 1 .108-.09l.921-.061a.108.108 0 0 1 .109.078l.564 2.342c.012.047.029.047.041 0l.6-2.424a.131.131 0 0 1 .108-.092l.996-.064c.048-.004.077.031.065.078l-1.09 4.104a.113.113 0 0 1-.109.082l-1.121-.031a.12.12 0 0 1-.109-.086l-.535-1.965c-.012-.047-.033-.047-.045 0l-.522 1.934a.12.12 0 0 1-.11.082l-1.109-.031a.123.123 0 0 1-.108-.088l-.873-3.618c-.011-.047.019-.088.066-.09zm-.288 9.623v-3.561a.089.089 0 0 0-.087-.088l-1.252-.029a.095.095 0 0 1-.091-.09l-.046-1.125a.082.082 0 0 1 .083-.086l4.047.096c.048 0 .087.041.085.088l-.022 1.088a.093.093 0 0 1-.089.088l-1.139.004a.09.09 0 0 0-.087.088v3.447c0 .049-.039.09-.087.092l-1.227.07a.08.08 0 0 1-.088-.082zm2.834-2.379c0-1.918 1.321-2.482 2.416-2.482s2.339.73 2.339 2.316c0 1.9-1.383 2.482-2.416 2.482-1.033.001-2.339-.724-2.339-2.316zm5.139-.115c0-1.746 1.166-2.238 2.162-2.238s2.129.664 2.129 2.107c0 1.729-1.259 2.26-2.198 2.26s-2.093-.68-2.093-2.129zm7.259 1.711a.175.175 0 0 1-.139-.064l-1.187-1.631c-.029-.039-.053-.031-.053.018v1.67c0 .047-.039.09-.086.092l-1.052.061a.082.082 0 0 1-.087-.082l.039-3.842c0-.047.039-.086.088-.084l.881.02a.2.2 0 0 1 .137.074l1.293 1.902c.027.041.051.033.051-.014l.032-1.846a.087.087 0 0 1 .089-.086l.963.029c.047 0 .085.041.083.09l-.138 3.555a.097.097 0 0 1-.091.092l-.823.046zM16.258 8.23l.724-.014s.47.018.47-.434c0-.357-.411-.33-.411-.33l-.782.008a.09.09 0 0 0-.088.088v.598a.083.083 0 0 0 .087.084zM16.229 10.191h.99c.024 0 .35-.051.35-.404 0-.293-.229-.402-.441-.398l-.898.029a.089.089 0 0 0-.087.09v.596a.086.086 0 0 0 .086.087z"/></svg>
+                            </a>
+
+                            <a href="https://poipiku.com/2859250/" class="button-7" aria-label="Poipiku">poipiku</a>
+
+                            <p class="social-note">more soon!</p>
+                        </div>
+                </div>
+            </section>
+
+            <!--BOTTOM SPLIT-->
+            <div class="home-bottom">
+                <section class="about-box">
+                    <h2 class="about-heading">ABOUT ME!!</h2>
+                    <p>
+                        <strong class="hl-soft">HI, THERE!!</strong>
+                    </p>
+                    <p>
+                        the name's <b class="hl-soft">nekoraiinii</b>, but you can call me <b class="hl-soft">kou</b> or <b class="hl-soft">K</b>, by the way!
+                        i'm currently at my <span class="hl-soft">20s</span>, and i'm a <span class="hl-soft">self-taught artist</span> and <span class="hl-soft">authour</span>.
+                        i love to draw, write, and create things in general <i>(duh)</i>. i also love to play games, watch anime or web series, and read manga!
+                        i have a passion for art and storytelling, and i hope to share <i class="hl-soft">MOAR</i> of my work with the <span class="hl-soft">WORLD</span>!!
+                    </p>
+                    <p>
+                        <i><b>CURRENT HYPERFIXATIONS</b>:</i> <span class="hl-soft">ALNST/ZOMST</span>, <span class="hl-soft">MHA</span>, <span class="hl-soft">ANANTA</span>, <i>and the list goes on and on and on...</i>
+                    </p>
+                    <p>
+                        I'M ALSO OPEN FOR <strong class="hl-soft">COMMISSIONS</strong>, SO IF YOU'RE <i>INTERESTED</i>, PLEASE CHECK OUT MY <a href="commissions.html">COMMISSIONS PAGE</a>!! AND, AND! I'M ALSO <i>VEEEERY</i> OPEN TO <b><span class="hl-soft">ART/GAME COLLABORATIONS AND PASSION PROJECTS</span></b>! I WOULD LOVE TO WORK WITH YOU!!
+                    </p>
+                    <p>
+                        <span class="hl-soft">THANKIES A MILLON FOR VISITING MY WEBSITE!! SUPER DUPER!!</span> ヾ(≧▽≦*)o
+                    </p>
+                </section>
+
+                <aside class="fullbody-box">
+                    <img src="KOU_FULL.png" alt="nekoraiinii full body" class="fullbody-img">
+                </aside>
+            </div>
+        </div>
+    </main>
+    
+    <!--FOOTER-->
+    <footer class="site-footer">
+    <p>
+        <span>@nekoraiiini 2026</span>
+        <span>|</span>
+        <a href="mailto:nekoraiinii028@gmail.com">nekoraiinii028@gmail.com</a>
+    </p>
+    </footer>
+
+
+    <!--JAVAUHHHHH-->
+    <script>
+        const musicBtn = document.getElementById("music-btn");
+        const musicImg = document.getElementById("music-img");
+        const bgMusic = document.getElementById("bg-music");
+        const mainContainer = document.querySelector("main.container");
+
+        const IMG_UNMUTED = "MUSIC-ON.png";
+        const IMG_UNMUTED_HOVER = "MUSIC-ON-HOVER.png";
+        const IMG_MUTED = "MUTED.png";
+        const IMG_MUTED_HOVER = "MUTED-HOVER.png";
+
+        let isMuted = sessionStorage.getItem("bgmMuted") === "true";
+        let isHovered = false;
+        let hasRestoredTime = false;
+        let isSwappingPage = false;
+        let lightboxCloseTimer = null;
+
+        if (bgMusic) {
+            bgMusic.volume = 0.3;
+            bgMusic.muted = isMuted;
+        }
+        updateMusicImage();
+
+        function updateMusicImage() {
+            if (!musicImg) return;
+            if (isMuted) {
+                musicImg.src = isHovered ? IMG_MUTED_HOVER : IMG_MUTED;
+            } else {
+                musicImg.src = isHovered ? IMG_UNMUTED_HOVER : IMG_UNMUTED;
+            }
+        }
+
+        function restoreSavedTime() {
+            if (!bgMusic || hasRestoredTime) return;
+            const savedTime = parseFloat(sessionStorage.getItem("bgmTime"));
+            if (!Number.isNaN(savedTime) && savedTime > 0 && bgMusic.duration) {
+                bgMusic.currentTime = savedTime % bgMusic.duration;
+                hasRestoredTime = true;
+            } else if (!Number.isNaN(savedTime) && savedTime > 0) {
+                bgMusic.currentTime = savedTime;
+                hasRestoredTime = true;
+            }
+        }
+
+        function tryPlayMusic() {
+            if (!bgMusic) return;
+            if (!isMuted && bgMusic.paused) {
+                bgMusic.play().catch((err) => {
+                    console.log("Waiting for user interaction or checking audio:", err);
+                });
+            }
+        }
+
+        if (bgMusic) {
+            bgMusic.addEventListener("loadedmetadata", () => {
+                restoreSavedTime();
+                bgMusic.muted = isMuted;
+                updateMusicImage();
+                tryPlayMusic();
+            });
+
+            bgMusic.addEventListener("canplay", () => {
+                restoreSavedTime();
+                tryPlayMusic();
+            }, { once: true });
+
+            tryPlayMusic();
+        }
+
+        function unlockAudioOnce() {
+            restoreSavedTime();
+            tryPlayMusic();
+            document.removeEventListener("pointerdown", unlockAudioOnce);
+            document.removeEventListener("keydown", unlockAudioOnce);
+        }
+
+        document.addEventListener("pointerdown", unlockAudioOnce);
+        document.addEventListener("keydown", unlockAudioOnce);
+
+        if (musicBtn) {
+            musicBtn.addEventListener("click", (e) => {
+                e.stopPropagation();
+                isMuted = !isMuted;
+                if (bgMusic) bgMusic.muted = isMuted;
+                sessionStorage.setItem("bgmMuted", isMuted);
+
+                if (!isMuted) {
+                    tryPlayMusic();
+                }
+
+                updateMusicImage();
+            });
+
+            musicBtn.addEventListener("mouseenter", () => {
+                isHovered = true;
+                updateMusicImage();
+            });
+
+            musicBtn.addEventListener("mouseleave", () => {
+                isHovered = false;
+                updateMusicImage();
+            });
+        }
+
+        window.addEventListener("pagehide", () => {
+            if (!bgMusic) return;
+            sessionStorage.setItem("bgmTime", bgMusic.currentTime);
+            sessionStorage.setItem("bgmMuted", isMuted);
+        });
+
+        // LIGHTBOX / POPUP
+        const lightbox = document.getElementById("art-lightbox");
+        const lightboxImg = document.getElementById("lightbox-img");
+
+        function openLightbox(imgEl) {
+            if (!lightbox || !lightboxImg || !imgEl) return;
+            clearTimeout(lightboxCloseTimer);
+            lightboxImg.src = imgEl.currentSrc || imgEl.src;
+            lightboxImg.alt = imgEl.alt || "Enlarged artwork";
+            lightbox.classList.add("is-open");
+            lightbox.setAttribute("aria-hidden", "false");
+        }
+
+        function closeLightbox() {
+            if (!lightbox || !lightboxImg) return;
+            lightbox.classList.remove("is-open");
+            lightbox.setAttribute("aria-hidden", "true");
+            clearTimeout(lightboxCloseTimer);
+            lightboxCloseTimer = setTimeout(() => {
+                if (!lightbox.classList.contains("is-open")) {
+                    lightboxImg.src = "";
+                }
+            }, 220);
+        }
+
+        if (lightbox) {
+            lightbox.addEventListener("click", (e) => {
+                if (e.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+        }
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && lightbox && lightbox.classList.contains("is-open")) {
+                closeLightbox();
+            }
+        });
+
+        // SUB-PAGES (.HTML)
+        function initProjectsSubpages() {
+            if (!mainContainer) return;
+
+            const subpages = mainContainer.querySelectorAll(".projects-subpage");
+            const prevBtn = mainContainer.querySelector(".subpage-prev");
+            const nextBtn = mainContainer.querySelector(".subpage-next");
+            const balls = mainContainer.querySelectorAll(".subpage-ball");
+            let currentSubpage = 0;
+            let isSwitchingSubpage = false;
+            let switchTimer = null;
+
+            function updateBalls() {
+                balls.forEach((ball, i) => {
+                    const isActive = i === currentSubpage;
+                    const isHoveredBall = ball.matches(":hover") || ball.matches(":focus-visible");
+                    const img = ball.querySelector(".ball-img");
+
+                    ball.classList.toggle("is-active", isActive);
+                    if (img) {
+                        img.src = isActive || isHoveredBall ? "PINKBALL.png" : "WHITEBALL.png";
+                    }
+                });
+            }
+
+            function showSubpage(index) {
+                const total = subpages.length > 0 ? subpages.length : balls.length;
+                const targetIndex = Math.max(0, Math.min(index, total - 1));
+
+                if (targetIndex === currentSubpage || isSwitchingSubpage) {
+                    updateBalls();
+                    return;
+                }
+
+                isSwitchingSubpage = true;
+                clearTimeout(switchTimer);
+
+                const outgoing = subpages[currentSubpage];
+                const incoming = subpages[targetIndex];
+                currentSubpage = targetIndex;
+
+                if (prevBtn) prevBtn.hidden = currentSubpage === 0;
+                if (nextBtn) nextBtn.hidden = currentSubpage >= total - 1;
+                updateBalls();
+
+                if (!subpages.length) {
+                    isSwitchingSubpage = false;
+                    return;
+                }
+
+                if (outgoing) {
+                    outgoing.classList.remove("is-active");
+                }
+
+                switchTimer = setTimeout(() => {
+                    subpages.forEach((page, i) => {
+                        if (i !== targetIndex) {
+                            page.classList.remove("is-visible", "is-active");
+                        }
+                    });
+
+                    if (incoming) {
+                        incoming.classList.add("is-visible");
+                        void incoming.offsetWidth;
+                        incoming.classList.add("is-active");
+                    }
+
+                    isSwitchingSubpage = false;
+                }, 180);
+            }
+
+            subpages.forEach((page, i) => {
+                const active = i === 0;
+                page.classList.toggle("is-visible", active);
+                page.classList.toggle("is-active", active);
+            });
+
+            if (prevBtn) prevBtn.hidden = true;
+            if (nextBtn) nextBtn.hidden = (subpages.length || balls.length) <= 1;
+            updateBalls();
+
+            if (prevBtn) {
+                prevBtn.addEventListener("click", () => showSubpage(currentSubpage - 1));
+            }
+            if (nextBtn) {
+                nextBtn.addEventListener("click", () => showSubpage(currentSubpage + 1));
+            }
+
+            balls.forEach((ball, i) => {
+                ball.addEventListener("click", () => {
+                    const target = ball.dataset.goto !== undefined ? Number(ball.dataset.goto) : i;
+                    showSubpage(target);
+                });
+                ball.addEventListener("mouseenter", updateBalls);
+                ball.addEventListener("mouseleave", updateBalls);
+                ball.addEventListener("focus", updateBalls);
+                ball.addEventListener("blur", updateBalls);
+            });
+
+            mainContainer.querySelectorAll(".portfolio-item, .project-media").forEach((item) => {
+                item.addEventListener("click", () => {
+                    openLightbox(item.querySelector("img"));
+                });
+            });
+        }
+
+        // PAGE SWAP / LOADING ANIMATION
+        function updateActiveNav(targetPathname) {
+            const targetFile = (targetPathname.split("/").pop() || "index.html").toLowerCase();
+            document.querySelectorAll("nav a[href]").forEach((link) => {
+                const href = link.getAttribute("href") || "";
+                const linkFile = (href.split("/").pop() || "index.html").toLowerCase();
+                link.classList.toggle("active", linkFile === targetFile);
+            });
+        }
+
+        function revealPage() {
+            requestAnimationFrame(() => {
+                if (mainContainer) {
+                    mainContainer.style.transition = "opacity 0.22s ease, transform 0.22s ease";
+                    mainContainer.style.opacity = "1";
+                    mainContainer.style.transform = "translateY(0)";
+                }
+                document.body.classList.remove("page-leaving");
+                document.body.classList.add("page-loaded");
+            });
+        }
+
+        async function swapPage(targetUrl, pushHistory = true) {
+            if (!mainContainer || isSwappingPage) return;
+            isSwappingPage = true;
+
+            try {
+                if (bgMusic) {
+                    sessionStorage.setItem("bgmTime", bgMusic.currentTime);
+                    sessionStorage.setItem("bgmMuted", isMuted);
+                }
+
+                mainContainer.style.opacity = "0";
+                mainContainer.style.transform = "translateY(-4px)";
+
+                const [res] = await Promise.all([
+                    fetch(targetUrl.href),
+                    new Promise((resolve) => setTimeout(resolve, 200))
+                ]);
+
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+                const htmlText = await res.text();
+                const parser = new DOMParser();
+                const nextDoc = parser.parseFromString(htmlText, "text/html");
+                const nextMain = nextDoc.querySelector("main.container");
+
+                if (!nextMain) {
+                    window.location.href = targetUrl.href;
+                    return;
+                }
+
+                mainContainer.innerHTML = nextMain.innerHTML;
+                if (nextDoc.title) {
+                    document.title = nextDoc.title;
+                }
+
+                if (pushHistory) {
+                    history.pushState({ url: targetUrl.href }, "", targetUrl.href);
+                }
+
+                updateActiveNav(targetUrl.pathname);
+                initProjectsSubpages();
+
+                void mainContainer.offsetWidth;
+                mainContainer.style.opacity = "1";
+                mainContainer.style.transform = "translateY(0)";
+            } catch (err) {
+                window.location.href = targetUrl.href;
+            } finally {
+                isSwappingPage = false;
+            }
+        }
+
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", () => {
+                revealPage();
+                updateActiveNav(window.location.pathname);
+                initProjectsSubpages();
+            });
+        } else {
+            revealPage();
+            updateActiveNav(window.location.pathname);
+            initProjectsSubpages();
+        }
+
+        window.addEventListener("pageshow", revealPage);
+
+        document.addEventListener("click", (e) => {
+            const link = e.target.closest("a[href]");
+            if (!link) return;
+
+            const href = link.getAttribute("href");
+            if (
+                !href ||
+                href.startsWith("#") ||
+                href.startsWith("mailto:") ||
+                link.target === "_blank" ||
+                e.ctrlKey ||
+                e.metaKey ||
+                e.shiftKey ||
+                e.altKey
+            ) {
+                return;
+            }
+
+            const targetUrl = new URL(href, window.location.href);
+            if (targetUrl.origin !== window.location.origin) {
+                return;
+            }
+
+            if (targetUrl.pathname === window.location.pathname && targetUrl.search === window.location.search) {
+                return;
+            }
+
+            e.preventDefault();
+            swapPage(targetUrl, true);
+        });
+
+        window.addEventListener("popstate", () => {
+            swapPage(new URL(window.location.href), false);
+        });
+    </script>
+</body>
+</html>

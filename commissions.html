@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEKORAIINII'S WEBSITE</title>
+    <meta name="description" content="this is nekoraiinii's website! all developed by yours truly.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--AYE IT'S A HEADER!!-->
+    <header class="site-header">
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME/ABOUT</a></li>
+                <li><a href="projects.html">PROJECTS/PORTFOLIO</a></li>
+                <li><a class="active" href="commissions.html">COMMISSIONS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <button type="button" class="music-corner-btn" id="music-btn" aria-label="Toggle music" title="casette tape dream by sharou [bgm loop]">
+        <img src="MUSIC-ON.png" alt="music button" id="music-img">
+    </button>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="casette tape dream by sharou [bgm loop].mp3" type="audio/mpeg">
+    </audio>
+
+    <!--MAIN PAGE CONTENT GOES HERE-->
+    <main class="container">
+        <!--THE IMAGE BORDERS!!-->
+        <img src="1.png" alt="" class="corner corner-tl">
+        <img src="3.png" alt="" class="corner corner-tr">
+        <img src="4.png" alt="" class="corner corner-bl">
+        <img src="2.png" alt="" class="corner corner-br">
+
+
+        <div class="subpage-wrapper">
+            <!--OUTER LEFT AND RIGHT ARROWS-->
+            <button type="button" class="subpage-arrow subpage-prev" aria-label="Previous commissions page" hidden>
+                <img src="L.png" alt="" class="arrow-default">
+                <img src="L-PINK.png" alt="" class="arrow-hover">
+            </button>
+
+            <button type="button" class="subpage-arrow subpage-next" aria-label="Next commissions page">
+                <img src="R.png" alt="" class="arrow-default">
+                <img src="R-PINK.png" alt="" class="arrow-hover">
+            </button>
+
+            <!--SUB-PAGE 1: SKETCHES + CHIBI / HEAD & BUST-->
+            <section class="projects-subpage is-active" aria-label="Commissions: Sketches and Chibi/Bust">
+                <h1 class="subpage-title">COMMISSIONS</h1>
+
+                <div class="comm-rows">
+                    <!--ROW 1: MINI WINDOW LEFT + CLEAN SKETCH / COLOURED SKETCH RIGHT-->
+                    <article class="comm-row">
+                        <div class="mini-slider" data-samples='["andres_rkgk.png","NARUKO.png","IVTI_twosons_onehunger.png","LOHEN.png"]'>
+                            <div class="mini-window">
+                                <img src="sample-sketch-1.png" alt="sketch commission sample" class="mini-img">
+                                <button type="button" class="mini-arrow mini-prev" aria-label="Previous sketch sample">
+                                    <img src="L.png" alt="" class="arrow-default">
+                                    <img src="L-PINK.png" alt="" class="arrow-hover">
+                                </button>
+                                <button type="button" class="mini-arrow mini-next" aria-label="Next sketch sample">
+                                    <img src="R.png" alt="" class="arrow-default">
+                                    <img src="R-PINK.png" alt="" class="arrow-hover">
+                                </button>
+                            </div>
+                            <div class="mini-dots" aria-label="Sketch sample indicator"></div>
+                        </div>
+
+                        <div class="comm-copy">
+                            <h2 class="comm-tier">CLEAN SKETCH</h2>
+                            <p class="comm-price">
+                                $10 CAD
+                                <span>|</span>
+                                ₱350 PHP
+                            </p>
+
+                            <h2 class="comm-tier">COLOURED SKETCH</h2>
+                            <p class="comm-price">
+                                $20 CAD
+                                <span>|</span>
+                                ₱750 PHP
+                            </p>
+                        </div>
+                    </article>
+
+                    <!--ROW 2: MINI WINDOW LEFT + CHIBI / HEAD & BUST RIGHT-->
+                    <article class="comm-row">
+                        <div class="mini-slider" data-samples='["louise.png","HANATSU.png","kiri_kazuya.png","KOE_MOUSE.png"]'>
+                            <div class="mini-window">
+                                <img src="sample-chibi-1.png" alt="head and bust, half/full render commission sample" class="mini-img">
+                                <button type="button" class="mini-arrow mini-prev" aria-label="Previous character sample">
+                                    <img src="L.png" alt="" class="arrow-default">
+                                    <img src="L-PINK.png" alt="" class="arrow-hover">
+                                </button>
+                                <button type="button" class="mini-arrow mini-next" aria-label="Next character sample">
+                                    <img src="R.png" alt="" class="arrow-default">
+                                    <img src="R-PINK.png" alt="" class="arrow-hover">
+                                </button>
+                            </div>
+                            <div class="mini-dots" aria-label="Character sample indicator"></div>
+                        </div>
+
+                        <div class="comm-copy">
+                            <h2 class="comm-tier">CHIBI</h2>
+                            <p class="comm-sub"><i>COMING SOON!</i></p>
+
+                            <h2 class="comm-tier">HEAD / BUST</h2>
+                            <p class="comm-price">
+                                HALF RENDER: $25 CAD
+                                <span>|</span>
+                                ₱900 PHP
+                            </p>
+                            <p class="comm-price">
+                                FULL RENDER: $35 CAD
+                                <span>|</span>
+                                ₱1.2K PHP
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!--SUB-PAGE 2: HALF BODY / FULLBODY + FREE SIMPLE BG + ADD ONS-->
+            <section class="projects-subpage" aria-label="Commissions: Half Body, Fullbody, and Add-ons">
+                <h1 class="subpage-title">COMMISSIONS</h1>
+
+                <div class="comm-row comm-row--top">
+                    <div class="mini-slider" data-samples='["ANGEL.png","LOU_fasho.png","KIRI_YUTO.png","save_a_case_ride_a_detective.png","SEBASTIAN.png"]'>
+                        <div class="mini-window">
+                            <img src="sample-half-1.png" alt="Half body commission sample" class="mini-img">
+                            <button type="button" class="mini-arrow mini-prev" aria-label="Previous half body sample">
+                                <img src="L.png" alt="" class="arrow-default">
+                                <img src="L-PINK.png" alt="" class="arrow-hover">
+                            </button>
+                            <button type="button" class="mini-arrow mini-next" aria-label="Next half body sample">
+                                <img src="R.png" alt="" class="arrow-default">
+                                <img src="R-PINK.png" alt="" class="arrow-hover">
+                            </button>
+                        </div>
+                        <div class="mini-dots" aria-label="Half body sample indicator"></div>
+                    </div>
+
+                    <div class="comm-copy">
+                        <h2 class="comm-tier">HALF BODY</h2>
+                        <p class="comm-price">
+                            HALF RENDER: $45 CAD
+                            <span>|</span>
+                            ₱1.6K PHP
+                        </p>
+                        <p class="comm-price">
+                            FULL RENDER: $55 CAD
+                            <span>|</span>
+                            ₱1.9K PHP
+                        </p>
+
+                        <h2 class="comm-tier">FULLBODY</h2>
+                        <p class="comm-sub"><i>COMING SOON!</i></p>
+                    </div>
+                </div>
+
+                <p class="comm-free-bg">FREE SIMPLE BG - COLOUR, PATTERN, GRADIENT, SYMBOL, ETC.!!</p>
+
+                <div class="comm-addons">
+                    <h2 class="comm-section-heading">ADD ONS</h2>
+                    <ul class="comm-addons-list">
+                        <li>
+                            <span>EXTRA ITEMS (PROPS, PETS, ETC.)</span>
+                            <span>+$10 | +₱420 PHP</span>
+                        </li>
+                        <li>
+                            <span>DETAILED BG</span>
+                            <span>+$30 | +₱1.2K PHP</span>
+                        </li>
+                        <li>
+                            <span>EXTRA CHARACTER++</span>
+                            <span>+DOUBLE THE BASE PRICE</span>
+                        </li>
+                    </ul>
+                    <p class="comm-slots-hint">
+                        check the next page for <b>slots &amp; waitlist</b>—feel free to <b>DM me</b> for inquiries!
+                    </p>
+                </div>
+            </section>
+
+            <!--SUB-PAGE 3: PAYMENT POLICY, REVISIONS, TAT & SLOTS-->
+            <section class="projects-subpage" aria-label="Commissions: Policies and Slots">
+                <h1 class="subpage-title">COMMISSIONS</h1>
+
+                <div class="comm-info-block">
+                    <h2 class="comm-section-heading">PAYMENT POLICY</h2>
+                    <p>1. <b>SKETCH FIRST</b> before payment by default (unless otherwise agreed upon).</p>
+                    <p>2. <b>FULL PAYMENT</b> REQUIRED BEFORE PROCEEDING.</p>
+                    <p>3. <b>ACCEPTED METHODS</b>: PayPal, GCash, or Wise.</p>
+                    <p>4. <b>NO EXCEPTIONS!!</b> <i>NO PAY, NO ART.</i></p>
+                    <p>5. <b>REFUNDS</b> are not available once rendering has commenced.</p>
+                </div>
+
+                <div class="comm-info-block">
+                    <h2 class="comm-section-heading">REVISIONS</h2>
+                    <p>
+                        WILL ONLY ACCEPT <b>3 FREE MAJOR REVISIONS</b>!! ANY <i>ADDITIONAL REVISIONS</i> WILL BE CHARGED, <i>$10 CAD / ₱350 PHP</i>.
+                        <i>(please note that minor tweaks may be included in the initial sketch stage.)</i>
+                    </p>
+                </div>
+
+                <div class="comm-info-block">
+                    <h2 class="comm-section-heading">TAT</h2>
+                    <p>
+                        <b>TAT</b> (TURN-AROUND-TIME) — <b>USUALLY 3-14 DAYS</b>.
+                        BUT FOR <i>HIGHLY-DETAILED</i> ART PIECES, IT MAY TAKE UP TO <b>1-2 MONTHS MAX</b>.
+                        <i>I WILL KEEP YOU UPDATED ON THE PROGRESS!!</i>
+                    </p>
+                </div>
+
+                <div class="comm-info-block comm-slots-block">
+                    <h2 class="comm-section-heading">SLOTS &amp; WAITLIST</h2>
+
+                    <table class="comm-slots-table">
+                        <thead>
+                            <tr>
+                                <th>CATEGORY</th>
+                                <th>SLOT</th>
+                                <th>CLIENT</th>
+                                <th>DETAILS / RENDER</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- SKETCHES (CLEAN / COLOURED) — 4 SLOTS -->
+                            <tr>
+                                <td rowspan="4">SKETCHES</td>
+                                <td>#1</td>
+                                <td>—</td>
+                                <td>Clean / Coloured Sketch</td>
+                                <td class="slot-open">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>#2</td>
+                                <td>—</td>
+                                <td>Clean / Coloured Sketch</td>
+                                <td class="slot-open">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>#3</td>
+                                <td>—</td>
+                                <td>Clean / Coloured Sketch</td>
+                                <td class="slot-open">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>#4</td>
+                                <td>—</td>
+                                <td>Clean / Coloured Sketch</td>
+                                <td class="slot-open">OPEN</td>
+                            </tr>
+
+                            <!-- HEAD / BUST — 3 SLOTS -->
+                            <tr>
+                                <td rowspan="3">HEAD / BUST</td>
+                                <td>#1</td>
+                                <td>—</td>
+                                <td>Half / Full Render</td>
+                                <td class="slot-open">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>#2</td>
+                                <td>—</td>
+                                <td>Half / Full Render</td>
+                                <td class="slot-open">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>#3</td>
+                                <td>—</td>
+                                <td>Half / Full Render</td>
+                                <td class="slot-open">OPEN</td>
+                            </tr>
+
+                            <!-- HALF BODY — 3 SLOTS -->
+                            <tr>
+                                <td rowspan="3">HALF BODY</td>
+                                <td>#1</td>
+                                <td>—</td>
+                                <td>Half / Full Render</td>
+                                <td class="slot-open">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>#2</td>
+                                <td>—</td>
+                                <td>Half / Full Render</td>
+                                <td class="slot-open">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>#3</td>
+                                <td>—</td>
+                                <td>Half / Full Render</td>
+                                <td class="slot-open">OPEN</td>
+                            </tr>
+
+                            <!-- WAITLIST — 5 SLOTS -->
+                            <tr>
+                                <td rowspan="5">WAITLIST</td>
+                                <td>W1</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td class="slot-wait">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>W2</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td class="slot-wait">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>W3</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td class="slot-wait">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>W4</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td class="slot-wait">OPEN</td>
+                            </tr>
+                            <tr>
+                                <td>W5</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td class="slot-wait">OPEN</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!--SUB-PAGE 4: T & C-->
+            <section class="projects-subpage" aria-label="Commissions: Terms and Conditions">
+                <h1 class="subpage-title">COMMISSIONS</h1>
+
+                <div class="comm-info-block comm-tos">
+                    <h2 class="comm-section-heading">TERMS AND CONDITIONS</h2>
+                    <p class="tos-intro">By commissioning me, you agree to the following terms and conditions. These terms are subject to change with notice.</p>
+
+                    <h3 class="tos-subheading">1. General Terms</h3>
+                    <ul class="tos-list">
+                        <li>I reserve the right to decline or cancel any commission request at any time without obligation to explain.</li>
+                        <li>You agree to provide clear visual references and timely, clear feedback during the revision stages. <em>(Note: No AI-generated images are accepted as references.)</em></li>
+                        <li><strong>Game Art Assets:</strong> I am also open for game art asset commissions—feel free to reach out with details about what you need!</li>
+                    </ul>
+
+                    <h3 class="tos-subheading">2. Do's and Don'ts</h3>
+                    <p>Please read carefully before inquiring! If you are unsure whether your request fits, feel free to DM me first to ask.</p>
+
+                    <p class="tos-tag tos-do"><strong>WILL DRAW (Do's):</strong></p>
+                    <ul class="tos-list">
+                        <li>Original Characters (OCs), Fanart, and Persona art</li>
+                        <li>Ships / Couples (OC x OC, Canon x OC, Canon x Canon)</li>
+                        <li>Kemonomimi (human characters with animal ears/tails)</li>
+                        <li>Game art assets (DM to discuss scope and details)</li>
+                        <li>Mild gore / horror elements</li>
+                        <li>Mild NSFW / suggestive themes (please DM to confirm boundaries)</li>
+                    </ul>
+
+                    <p class="tos-tag tos-maybe"><strong>DEPENDS (Ask First):</strong></p>
+                    <ul class="tos-list">
+                        <li>Highly detailed character designs, intricate armor/weapons, or complex backgrounds (may incur a fee).</li>
+                    </ul>
+
+                    <p class="tos-tag tos-dont"><strong>WILL NOT DRAW (Don'ts):</strong></p>
+                    <ul class="tos-list">
+                        <li>Full furry / anthropomorphic characters</li>
+                        <li>Mecha / heavy machinery</li>
+                        <li>Heavy/explicit NSFW or hateful/offensive content</li>
+                        <li>Chibis <em>(currently closed until samples are released)</em></li>
+                    </ul>
+
+                    <h3 class="tos-subheading">3. Payment Policy</h3>
+                    <ul class="tos-list">
+                        <li><strong>Sketch First:</strong> By default, I will provide an initial sketch before requiring payment (unless otherwise agreed upon).</li>
+                        <li><strong>Full Payment Required:</strong> Once you approve the initial sketch, <strong>100% full payment is required</strong> before I proceed with lineart, coloring, or rendering. <strong>No pay, no art—no exceptions.</strong></li>
+                        <li><strong>Accepted Payment Methods:</strong> PayPal, GCash, or Wise (accepted in CAD or PHP).</li>
+                    </ul>
+
+                    <h3 class="tos-subheading">4. Process, Updates &amp; Revisions</h3>
+                    <ul class="tos-list">
+                        <li><strong>Progress Updates:</strong> I will provide consistent updates as much as possible across key stages (sketch, base colors, and final rendering).</li>
+                        <li><strong>Timelapse / Speedpaint Requests:</strong> My drawing program does not automatically record progress. If you would like a video proof, timelapse, or speedpaint, <strong>you must request this before I begin drawing.</strong></li>
+                        <li><strong>Revisions:</strong> Minor tweaks are included during the initial sketch stage. You are entitled to <strong>up to 3 free major revisions</strong> during the process. Any additional major revisions beyond the 3 free ones will incur a fee of <strong>$10 CAD / ₱350 PHP</strong> per revision.</li>
+                    </ul>
+
+                    <h3 class="tos-subheading">5. Turnaround Time (TAT)</h3>
+                    <ul class="tos-list">
+                        <li>Standard commissions typically take <strong>3 to 14 days</strong> to complete.</li>
+                        <li>Highly detailed or complex pieces may take <strong>up to 1 to 2 months maximum</strong>.</li>
+                        <li>I will keep you updated on my progress and notify you immediately if any unexpected delays occur.</li>
+                    </ul>
+
+                    <h3 class="tos-subheading">6. Delivery</h3>
+                    <ul class="tos-list">
+                        <li>The final artwork will be delivered digitally as a high-resolution <strong>PNG</strong> via email or Google Drive.</li>
+                        <li><strong>No physical copies</strong> will be shipped or provided.</li>
+                    </ul>
+
+                    <h3 class="tos-subheading">7. Copyright, Usage &amp; AI Policy</h3>
+                    <ul class="tos-list">
+                        <li><strong>Artist Rights:</strong> I, the Artist, retain full copyright and ownership of the commissioned artwork, including the right to post it on my social media, use it in portfolios, or include it in commission examples (unless a private commission is agreed upon beforehand).</li>
+                        <li><strong>Client Rights (Personal Use Only):</strong> You may use the artwork for personal, non-commercial purposes (e.g., profile pictures, banners, wallpapers, or personal prints).</li>
+                        <li><strong>Official Pages &amp; Collabs:</strong> Official pages (such as game, project, or creator/IP pages) may repost or share the artwork with proper credit, provided it is <strong>not used for commercial purposes</strong>—unless we arrange a separate collaboration where I am commissioned to create official merchandise.</li>
+                        <li><strong>Credit:</strong> You agree to properly credit me as the artist whenever sharing or posting the artwork online.</li>
+                        <li><strong>Strictly Prohibited:</strong> Reselling, redistributing, tracing, or claiming the artwork as your own without my prior written permission, or using it commercially without purchasing commercial rights / agreeing to a collab.</li>
+                        <li><strong>Zero AI Policy:</strong> Feeding, uploading, or using my artwork in any AI training models, generators, or NFT platforms is strictly forbidden.</li>
+                    </ul>
+
+                    <h3 class="tos-subheading">8. Refunds &amp; Cancellations</h3>
+                    <ul class="tos-list">
+                        <li><strong>Non-Refundable Payments:</strong> All completed payments are strictly <strong>non-refundable</strong> once rendering/work past the sketch stage has commenced.</li>
+                        <li><strong>Artist Cancellation:</strong> If I must cancel a commission on my end due to unforeseen circumstances after you have paid, a full refund will be issued.</li>
+                    </ul>
+
+                    <h3 class="tos-subheading">9. Contact</h3>
+                    <p>For inquiries, complexity checks, or commission requests, reach out to me through any of the platforms below (or use the social links directly on my website):</p>
+                    <ul class="tos-list">
+                        <li><strong>Facebook:</strong> 枯宇猫雨</li>
+                        <li><strong>Instagram:</strong> @nekoraiinii</li>
+                        <li><strong>X / Twitter:</strong> @nekoraiinii</li>
+                        <li><strong>Email:</strong> nekoraiinii028@gmail.com</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Bottom indicator balls (4 sub-pages) -->
+            <div class="subpage-balls" aria-label="Commissions sub-page indicator">
+                <button type="button" class="subpage-ball is-active" data-goto="0" aria-label="Commissions page 1">
+                    <img src="PINKBALL.png" alt="" class="ball-img">
+                </button>
+                <button type="button" class="subpage-ball" data-goto="1" aria-label="Commissions page 2">
+                    <img src="WHITEBALL.png" alt="" class="ball-img">
+                </button>
+                <button type="button" class="subpage-ball" data-goto="2" aria-label="Commissions page 3">
+                    <img src="WHITEBALL.png" alt="" class="ball-img">
+                </button>
+                <button type="button" class="subpage-ball" data-goto="3" aria-label="Commissions page 4">
+                    <img src="WHITEBALL.png" alt="" class="ball-img">
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!--DIMMED POPUP FOR SAMPLES-->
+    <div class="art-popup" id="art-lightbox" aria-hidden="true" role="dialog" aria-label="Artwork preview">
+        <figure class="art-popup-box">
+            <img src="" alt="" id="lightbox-img">
+        </figure>
+    </div>
+    
+    <!--FOOTER-->
+    <footer class="site-footer">
+    <p>
+        <span>@nekoraiiini 2026</span>
+        <span>|</span>
+        <a href="mailto:nekoraiinii028@gmail.com">nekoraiinii028@gmail.com</a>
+    </p>
+    </footer>
+
+
+    <!--JAVAUHHHHH-->
+    <script>
+        const musicBtn = document.getElementById("music-btn");
+        const musicImg = document.getElementById("music-img");
+        const bgMusic = document.getElementById("bg-music");
+        const mainContainer = document.querySelector("main.container");
+
+        const IMG_UNMUTED = "MUSIC-ON.png";
+        const IMG_UNMUTED_HOVER = "MUSIC-ON-HOVER.png";
+        const IMG_MUTED = "MUTED.png";
+        const IMG_MUTED_HOVER = "MUTED-HOVER.png";
+
+        let isMuted = sessionStorage.getItem("bgmMuted") === "true";
+        let isHovered = false;
+        let hasRestoredTime = false;
+        let isSwappingPage = false;
+        let lightboxCloseTimer = null;
+
+        if (bgMusic) {
+            bgMusic.volume = 0.3;
+            bgMusic.muted = isMuted;
+        }
+        updateMusicImage();
+
+        function updateMusicImage() {
+            if (!musicImg) return;
+            if (isMuted) {
+                musicImg.src = isHovered ? IMG_MUTED_HOVER : IMG_MUTED;
+            } else {
+                musicImg.src = isHovered ? IMG_UNMUTED_HOVER : IMG_UNMUTED;
+            }
+        }
+
+        function restoreSavedTime() {
+            if (!bgMusic || hasRestoredTime) return;
+            const savedTime = parseFloat(sessionStorage.getItem("bgmTime"));
+            if (!Number.isNaN(savedTime) && savedTime > 0 && bgMusic.duration) {
+                bgMusic.currentTime = savedTime % bgMusic.duration;
+                hasRestoredTime = true;
+            } else if (!Number.isNaN(savedTime) && savedTime > 0) {
+                bgMusic.currentTime = savedTime;
+                hasRestoredTime = true;
+            }
+        }
+
+        function tryPlayMusic() {
+            if (!bgMusic) return;
+            if (!isMuted && bgMusic.paused) {
+                bgMusic.play().catch((err) => {
+                    console.log("Waiting for user interaction or checking audio:", err);
+                });
+            }
+        }
+
+        if (bgMusic) {
+            bgMusic.addEventListener("loadedmetadata", () => {
+                restoreSavedTime();
+                bgMusic.muted = isMuted;
+                updateMusicImage();
+                tryPlayMusic();
+            });
+
+            bgMusic.addEventListener("canplay", () => {
+                restoreSavedTime();
+                tryPlayMusic();
+            }, { once: true });
+
+            tryPlayMusic();
+        }
+
+        function unlockAudioOnce() {
+            restoreSavedTime();
+            tryPlayMusic();
+            document.removeEventListener("pointerdown", unlockAudioOnce);
+            document.removeEventListener("keydown", unlockAudioOnce);
+        }
+
+        document.addEventListener("pointerdown", unlockAudioOnce);
+        document.addEventListener("keydown", unlockAudioOnce);
+
+        if (musicBtn) {
+            musicBtn.addEventListener("click", (e) => {
+                e.stopPropagation();
+                isMuted = !isMuted;
+                if (bgMusic) bgMusic.muted = isMuted;
+                sessionStorage.setItem("bgmMuted", isMuted);
+
+                if (!isMuted) {
+                    tryPlayMusic();
+                }
+
+                updateMusicImage();
+            });
+
+            musicBtn.addEventListener("mouseenter", () => {
+                isHovered = true;
+                updateMusicImage();
+            });
+
+            musicBtn.addEventListener("mouseleave", () => {
+                isHovered = false;
+                updateMusicImage();
+            });
+        }
+
+        window.addEventListener("pagehide", () => {
+            if (!bgMusic) return;
+            sessionStorage.setItem("bgmTime", bgMusic.currentTime);
+            sessionStorage.setItem("bgmMuted", isMuted);
+        });
+
+        // LIGHTBOX / POPUP
+        const lightbox = document.getElementById("art-lightbox");
+        const lightboxImg = document.getElementById("lightbox-img");
+
+        function openLightbox(imgEl) {
+            if (!lightbox || !lightboxImg || !imgEl) return;
+            clearTimeout(lightboxCloseTimer);
+            lightboxImg.src = imgEl.currentSrc || imgEl.src;
+            lightboxImg.alt = imgEl.alt || "Enlarged artwork";
+            lightbox.classList.add("is-open");
+            lightbox.setAttribute("aria-hidden", "false");
+        }
+
+        function closeLightbox() {
+            if (!lightbox || !lightboxImg) return;
+            lightbox.classList.remove("is-open");
+            lightbox.setAttribute("aria-hidden", "true");
+            clearTimeout(lightboxCloseTimer);
+            lightboxCloseTimer = setTimeout(() => {
+                if (!lightbox.classList.contains("is-open")) {
+                    lightboxImg.src = "";
+                }
+            }, 220);
+        }
+
+        if (lightbox) {
+            lightbox.addEventListener("click", (e) => {
+                if (e.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+        }
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && lightbox && lightbox.classList.contains("is-open")) {
+                closeLightbox();
+            }
+        });
+
+        // MINI SLIDER (REUSES SMALLER BALLS + SMOOTH FADE)
+        function initMiniSliders() {
+            if (!mainContainer) return;
+
+            mainContainer.querySelectorAll(".mini-slider").forEach((slider) => {
+                const img = slider.querySelector(".mini-img");
+                const prev = slider.querySelector(".mini-prev");
+                const next = slider.querySelector(".mini-next");
+                const dotsWrap = slider.querySelector(".mini-dots");
+
+                let samples = [];
+                try {
+                    samples = JSON.parse(slider.dataset.samples || "[]");
+                } catch (err) {
+                    samples = [];
+                }
+
+                if (!img || !samples.length) return;
+
+                let index = 0;
+                let fadeTimer = null;
+                let swapToken = 0;
+                const balls = [];
+
+                function updateMiniBalls() {
+                    balls.forEach((ball, i) => {
+                        const isActive = i === index;
+                        const isHoveredBall = ball.matches(":hover") || ball.matches(":focus-visible");
+                        const ballImg = ball.querySelector(".mini-ball-img");
+
+                        ball.classList.toggle("is-active", isActive);
+                        if (ballImg) {
+                            ballImg.src = isActive || isHoveredBall ? "PINKBALL.png" : "WHITEBALL.png";
+                        }
+                    });
+                }
+
+                // Set first sample immediately without fading on load
+                img.src = samples[0];
+                updateMiniBalls();
+
+                function renderSample(nextIndex) {
+                    const targetIndex = (nextIndex + samples.length) % samples.length;
+                    if (targetIndex === index) {
+                        updateMiniBalls();
+                        return;
+                    }
+
+                    index = targetIndex;
+                    const token = ++swapToken;
+                    updateMiniBalls();
+
+                    clearTimeout(fadeTimer);
+                    img.classList.add("is-fading");
+
+                    fadeTimer = setTimeout(async () => {
+                        const nextSrc = samples[index];
+                        const loader = new Image();
+                        loader.src = nextSrc;
+
+                        try {
+                            if (loader.decode) {
+                                await Promise.race([
+                                    loader.decode(),
+                                    new Promise((resolve) => setTimeout(resolve, 250))
+                                ]);
+                            }
+                        } catch (_) {}
+
+                        if (token !== swapToken) return;
+                        img.src = nextSrc;
+                        requestAnimationFrame(() => {
+                            if (token === swapToken) {
+                                img.classList.remove("is-fading");
+                            }
+                        });
+                    }, 120);
+                }
+
+                if (dotsWrap) {
+                    dotsWrap.innerHTML = "";
+                    samples.forEach((_, i) => {
+                        const ball = document.createElement("button");
+                        ball.type = "button";
+                        ball.className = "mini-ball";
+                        ball.setAttribute("aria-label", `Sample ${i + 1}`);
+
+                        const ballImg = document.createElement("img");
+                        ballImg.src = i === 0 ? "PINKBALL.png" : "WHITEBALL.png";
+                        ballImg.alt = "";
+                        ballImg.className = "mini-ball-img";
+
+                        ball.appendChild(ballImg);
+                        ball.addEventListener("click", (e) => {
+                            e.stopPropagation();
+                            renderSample(i);
+                        });
+                        ball.addEventListener("mouseenter", updateMiniBalls);
+                        ball.addEventListener("mouseleave", updateMiniBalls);
+                        ball.addEventListener("focus", updateMiniBalls);
+                        ball.addEventListener("blur", updateMiniBalls);
+
+                        dotsWrap.appendChild(ball);
+                        balls.push(ball);
+                    });
+                }
+
+                if (prev) {
+                    prev.addEventListener("click", (e) => {
+                        e.stopPropagation();
+                        renderSample(index - 1);
+                    });
+                }
+
+                if (next) {
+                    next.addEventListener("click", (e) => {
+                        e.stopPropagation();
+                        renderSample(index + 1);
+                    });
+                }
+
+                img.addEventListener("click", (e) => {
+                    e.stopPropagation();
+                    openLightbox(img);
+                });
+
+                updateMiniBalls();
+            });
+        }
+
+        // SUB-PAGES (.HTML)
+        function initProjectsSubpages() {
+            if (!mainContainer) return;
+
+            const subpages = mainContainer.querySelectorAll(".projects-subpage");
+            const prevBtn = mainContainer.querySelector(".subpage-prev");
+            const nextBtn = mainContainer.querySelector(".subpage-next");
+            const balls = mainContainer.querySelectorAll(".subpage-ball");
+            let currentSubpage = 0;
+            let isSwitchingSubpage = false;
+            let switchTimer = null;
+
+            function updateBalls() {
+                balls.forEach((ball, i) => {
+                    const isActive = i === currentSubpage;
+                    const isHoveredBall = ball.matches(":hover") || ball.matches(":focus-visible");
+                    const img = ball.querySelector(".ball-img");
+
+                    ball.classList.toggle("is-active", isActive);
+                    if (img) {
+                        img.src = isActive || isHoveredBall ? "PINKBALL.png" : "WHITEBALL.png";
+                    }
+                });
+            }
+
+            function showSubpage(index) {
+                const total = subpages.length > 0 ? subpages.length : balls.length;
+                const targetIndex = Math.max(0, Math.min(index, total - 1));
+
+                if (targetIndex === currentSubpage || isSwitchingSubpage) {
+                    updateBalls();
+                    return;
+                }
+
+                isSwitchingSubpage = true;
+                clearTimeout(switchTimer);
+
+                const outgoing = subpages[currentSubpage];
+                const incoming = subpages[targetIndex];
+                currentSubpage = targetIndex;
+
+                if (prevBtn) prevBtn.hidden = currentSubpage === 0;
+                if (nextBtn) nextBtn.hidden = currentSubpage >= total - 1;
+                updateBalls();
+
+                if (!subpages.length) {
+                    isSwitchingSubpage = false;
+                    return;
+                }
+
+                if (outgoing) {
+                    outgoing.classList.remove("is-active");
+                }
+
+                switchTimer = setTimeout(() => {
+                    subpages.forEach((page, i) => {
+                        if (i !== targetIndex) {
+                            page.classList.remove("is-visible", "is-active");
+                        }
+                    });
+
+                    if (incoming) {
+                        incoming.classList.add("is-visible");
+                        void incoming.offsetWidth;
+                        incoming.classList.add("is-active");
+                    }
+
+                    isSwitchingSubpage = false;
+                }, 180);
+            }
+
+            subpages.forEach((page, i) => {
+                const active = i === 0;
+                page.classList.toggle("is-visible", active);
+                page.classList.toggle("is-active", active);
+            });
+
+            if (prevBtn) prevBtn.hidden = true;
+            if (nextBtn) nextBtn.hidden = (subpages.length || balls.length) <= 1;
+            updateBalls();
+
+            if (prevBtn) {
+                prevBtn.addEventListener("click", () => showSubpage(currentSubpage - 1));
+            }
+            if (nextBtn) {
+                nextBtn.addEventListener("click", () => showSubpage(currentSubpage + 1));
+            }
+
+            balls.forEach((ball, i) => {
+                ball.addEventListener("click", () => {
+                    const target = ball.dataset.goto !== undefined ? Number(ball.dataset.goto) : i;
+                    showSubpage(target);
+                });
+                ball.addEventListener("mouseenter", updateBalls);
+                ball.addEventListener("mouseleave", updateBalls);
+                ball.addEventListener("focus", updateBalls);
+                ball.addEventListener("blur", updateBalls);
+            });
+
+            mainContainer.querySelectorAll(".portfolio-item, .project-media").forEach((item) => {
+                item.addEventListener("click", () => {
+                    openLightbox(item.querySelector("img"));
+                });
+            });
+
+            initMiniSliders();
+        }
+
+        // PAGE SWAP / LOADING ANIMATION
+        function updateActiveNav(targetPathname) {
+            const targetFile = (targetPathname.split("/").pop() || "index.html").toLowerCase();
+            document.querySelectorAll("nav a[href]").forEach((link) => {
+                const href = link.getAttribute("href") || "";
+                const linkFile = (href.split("/").pop() || "index.html").toLowerCase();
+                link.classList.toggle("active", linkFile === targetFile);
+            });
+        }
+
+        function revealPage() {
+            requestAnimationFrame(() => {
+                if (mainContainer) {
+                    mainContainer.style.transition = "opacity 0.22s ease, transform 0.22s ease";
+                    mainContainer.style.opacity = "1";
+                    mainContainer.style.transform = "translateY(0)";
+                }
+                document.body.classList.remove("page-leaving");
+                document.body.classList.add("page-loaded");
+            });
+        }
+
+        async function swapPage(targetUrl, pushHistory = true) {
+            if (!mainContainer || isSwappingPage) return;
+            isSwappingPage = true;
+
+            try {
+                if (bgMusic) {
+                    sessionStorage.setItem("bgmTime", bgMusic.currentTime);
+                    sessionStorage.setItem("bgmMuted", isMuted);
+                }
+
+                mainContainer.style.opacity = "0";
+                mainContainer.style.transform = "translateY(-4px)";
+
+                const [res] = await Promise.all([
+                    fetch(targetUrl.href),
+                    new Promise((resolve) => setTimeout(resolve, 200))
+                ]);
+
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+                const htmlText = await res.text();
+                const parser = new DOMParser();
+                const nextDoc = parser.parseFromString(htmlText, "text/html");
+                const nextMain = nextDoc.querySelector("main.container");
+
+                if (!nextMain) {
+                    window.location.href = targetUrl.href;
+                    return;
+                }
+
+                mainContainer.innerHTML = nextMain.innerHTML;
+                if (nextDoc.title) {
+                    document.title = nextDoc.title;
+                }
+
+                if (pushHistory) {
+                    history.pushState({ url: targetUrl.href }, "", targetUrl.href);
+                }
+
+                updateActiveNav(targetUrl.pathname);
+                initProjectsSubpages();
+
+                void mainContainer.offsetWidth;
+                mainContainer.style.opacity = "1";
+                mainContainer.style.transform = "translateY(0)";
+            } catch (err) {
+                window.location.href = targetUrl.href;
+            } finally {
+                isSwappingPage = false;
+            }
+        }
+
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", () => {
+                revealPage();
+                updateActiveNav(window.location.pathname);
+                initProjectsSubpages();
+            });
+        } else {
+            revealPage();
+            updateActiveNav(window.location.pathname);
+            initProjectsSubpages();
+        }
+
+        window.addEventListener("pageshow", revealPage);
+
+        document.addEventListener("click", (e) => {
+            const link = e.target.closest("a[href]");
+            if (!link) return;
+
+            const href = link.getAttribute("href");
+            if (
+                !href ||
+                href.startsWith("#") ||
+                href.startsWith("mailto:") ||
+                link.target === "_blank" ||
+                e.ctrlKey ||
+                e.metaKey ||
+                e.shiftKey ||
+                e.altKey
+            ) {
+                return;
+            }
+
+            const targetUrl = new URL(href, window.location.href);
+            if (targetUrl.origin !== window.location.origin) {
+                return;
+            }
+
+            if (targetUrl.pathname === window.location.pathname && targetUrl.search === window.location.search) {
+                return;
+            }
+
+            e.preventDefault();
+            swapPage(targetUrl, true);
+        });
+
+        window.addEventListener("popstate", () => {
+            swapPage(new URL(window.location.href), false);
+        });
+    </script>
+
+</body>
+</html>

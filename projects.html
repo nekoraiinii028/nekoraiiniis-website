@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEKORAIINII'S WEBSITE</title>
+    <meta name="description" content="this is nekoraiinii's website! all developed by yours truly.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--AYE IT'S A HEADER!!-->
+    <header class="site-header">
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME/ABOUT</a></li>
+                <li><a class="active" href="projects.html">PROJECTS/PORTFOLIO</a></li>
+                <li><a href="commissions.html">COMMISSIONS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <button type="button" class="music-corner-btn" id="music-btn" aria-label="Toggle music" title="casette tape dream by sharou [bgm loop]">
+        <img src="MUSIC-ON.png" alt="music button" id="music-img">
+    </button>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="casette tape dream by sharou [bgm loop].mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="art-popup" id="art-lightbox" aria-hidden="true" role="dialog" aria-label="Artwork preview">
+        <figure class="art-popup-box">
+            <img src="" alt="" id="lightbox-img">
+        </figure>
+    </div>
+
+    <!--MAIN PAGE CONTENT GOES HERE-->
+    <main class="container">
+        <!--THE IMAGE BORDERS!!-->
+        <img src="1.png" alt="" class="corner corner-tl">
+        <img src="3.png" alt="" class="corner corner-tr">
+        <img src="4.png" alt="" class="corner corner-bl">
+        <img src="2.png" alt="" class="corner corner-br">
+
+
+        <!--PROJECTS AND PORTFOLIO-->
+        <div class="subpage-wrapper">
+            <!-- Left / Right arrow buttons -->
+            <button type="button" class="subpage-arrow subpage-prev" aria-label="Previous projects page" hidden>
+                <img src="L.png" alt="" class="arrow-default">
+                <img src="L-PINK.png" alt="" class="arrow-hover">
+            </button>
+
+            <button type="button" class="subpage-arrow subpage-next" aria-label="Next projects page">
+                <img src="R.png" alt="" class="arrow-default">
+                <img src="R-PINK.png" alt="" class="arrow-hover">
+            </button>
+
+            <!--SUB-PAGE 1: PORTFOLIO-->
+            <section class="projects-subpage is-active" aria-label="Portfolio">
+                <h1 class="subpage-title">PORTFOLIO</h1>
+                <p class="subpage-subtitle">
+                    VISIT MY <a href="https://poipiku.com/2859250/" target="_blank" rel="noopener noreferrer">POIPIKU</a> FOR MORE!
+                </p>
+
+                <div class="portfolio-grid">
+                    <figure class="portfolio-item">
+                        <img src="LOU_fasho.png" alt="louise fashion illustration">
+                    </figure>
+                    <figure class="portfolio-item">
+                        <img src="louise.png" alt="louise portrait">
+                    </figure>
+                    <figure class="portfolio-item">
+                        <img src="IVTI_twosons_onehunger.png" alt="ivantill - two sons, one hunger">
+                    </figure>
+                    <figure class="portfolio-item">
+                        <img src="kiri_kazuya.png" alt="kiri kazuya OC">
+                    </figure>
+                </div>
+            </section>
+
+            <!--SUB-PAGE 2: PROJECTS AND STUFF!-->
+            <section class="projects-subpage" aria-label="Projects and Stuff">
+                <h1 class="subpage-title">PROJECTS AND MORE STUFF!!</h1>
+
+                <div class="projects-stagger">
+                    <!--ROW 1-->
+                    <article class="project-row">
+                        <div class="project-media">
+                            <img src="lqcover(og).jpg" alt="AMAEK banner preview">
+                        </div>
+                        <div class="project-copy">
+                            <h2 class="project-name">AMARANTHINE EKLEIPSIS</h2>
+                            <p class="project-tagline"><i>THIS IS A WEBTOON MADE BY YOURS TRULY!</i></p>
+                            <p class="project-desc">
+                                in the city of <span class="hl-pink"><b>ASTERBOROUGH</b></span>, a mysterious darkness plagues the night.
+                                for years, people have vanished in twilight without a trace, baffling the police and leaving cases unsolved.
+                                undeterred, former detective <span class="hl-pink"><b>Andres de Villa</b></span> continues the investigation on his own—only to discover he isn't dealing with an ordinary crime.
+                            </p>
+                            <p class="project-link">
+                                <a href="https://www.webtoons.com/en/canvas/amaranthine-ekleipsis/list?title_no=1089601" target="_blank" rel="noopener noreferrer"><u>click here to witness the amaranth eclipse!</u></a>
+                            </p>
+                        </div>
+                    </article>
+
+                    <!--ROW 2-->
+                    <article class="project-row project-row--reverse">
+                        <div class="project-media project-media--wide">
+                            <img src="DOUBLE_EXP.png" alt="double exposure project preview">
+                        </div>
+                        <div class="project-copy">
+                            <h2 class="project-name">DOUBLE EXPOSURE</h2>
+                            <p class="project-tagline"><i>I'M ONE OF THE CREATIVE MINDS BEHIND THIS!</i></p>
+                            <p class="project-desc">
+                                an esoteric short puzzle game. vanquish the ghosts of old film characters after accidentally releasing them into the wild.
+                                made for <span class="hl-pink"><b>GIANT JAM II</b></span> in 12 hours with a team of four.
+                            </p>
+                            <p class="project-link">
+                                <a href="https://computerology.itch.io/double-exposure" target="_blank" rel="noopener noreferrer"><u>click here for a short and <b>GOATED</b> spoopy game!</u></a>
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="projects-more-soon"><i>AND MORE SOON!</i></p>
+                <p class="projects-collab-note">
+                    <i>i am also open to <b>game collabs and passion projects</b></span>—feel free to reach out!</i>
+                </p>
+            </section>
+
+            <!--SUB-PAGE 3: UNUSED 12HR GAME JAM ART (STILL UNDER PROJECTS AND MORE STUFF)-->
+            <section class="projects-subpage" aria-label="Projects and More Stuff: Unused 12-Hour Game Jam Art">
+                <h1 class="subpage-title">PROJECTS AND MORE STUFF!!</h1>
+
+                <div class="jam-showcase-wrap">
+                    <h2 class="project-name jam-heading">DOUBLE EXPOSURE — UNUSED JAM ART</h2>
+                    <p class="project-tagline jam-tagline"><i>CUT ASSETS, CONCEPTS, &amp; EXTRA PIECES FROM THE 12-HR GIANT JAM II RUN!</i></p>
+
+                    <div class="mini-slider jam-slider" data-samples='["1_PROneut.png","2_PROthink.png","3_PROtalk.png","1_MVDIR.png", "2_MVDIR.png", "GAMEDEV DES.png"]'>
+                        <div class="mini-window jam-window">
+                            <img src="unused-jam-1.png" alt="Unused 12-hour game jam artwork sample" class="mini-img">
+                            <button type="button" class="mini-arrow mini-prev" aria-label="Previous game jam sample">
+                                <img src="L.png" alt="" class="arrow-default">
+                                <img src="L-PINK.png" alt="" class="arrow-hover">
+                            </button>
+                            <button type="button" class="mini-arrow mini-next" aria-label="Next game jam sample">
+                                <img src="R.png" alt="" class="arrow-default">
+                                <img src="R-PINK.png" alt="" class="arrow-hover">
+                            </button>
+                        </div>
+                        <div class="mini-dots" aria-label="Game jam sample indicator"></div>
+                    </div>
+
+                    <p class="project-desc jam-desc">
+                        unused pieces and early concepts from <span class="hl-pink"><b>DOUBLE EXPOSURE</b></span>—created during our 12-hour jam sprint.
+                    </p>
+                </div>
+            </section>
+
+            <!--bottom indicator balls-->
+            <div class="subpage-balls" aria-label="Sub-page indicator">
+                <button type="button" class="subpage-ball is-active" data-goto="0" aria-label="Page 1: Portfolio">
+                    <img src="PINKBALL.png" alt="" class="ball-img">
+                </button>
+
+                <button type="button" class="subpage-ball" data-goto="1" aria-label="Page 2: Projects and More Stuff">
+                    <img src="WHITEBALL.png" alt="" class="ball-img">
+                </button>
+
+                <button type="button" class="subpage-ball" data-goto="2" aria-label="Page 3: Unused 12-Hour Game Jam Art">
+                    <img src="WHITEBALL.png" alt="" class="ball-img">
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!--FOOTER-->
+    <footer class="site-footer">
+    <p>
+        <span>@nekoraiiini 2026</span>
+        <span>|</span>
+        <a href="mailto:nekoraiinii028@gmail.com">nekoraiinii028@gmail.com</a>
+    </p>
+    </footer>
+
+
+    <!--JAVAUHHHHH-->
+    <script>
+        const musicBtn = document.getElementById("music-btn");
+        const musicImg = document.getElementById("music-img");
+        const bgMusic = document.getElementById("bg-music");
+        const mainContainer = document.querySelector("main.container");
+
+        const IMG_UNMUTED = "MUSIC-ON.png";
+        const IMG_UNMUTED_HOVER = "MUSIC-ON-HOVER.png";
+        const IMG_MUTED = "MUTED.png";
+        const IMG_MUTED_HOVER = "MUTED-HOVER.png";
+
+        let isMuted = sessionStorage.getItem("bgmMuted") === "true";
+        let isHovered = false;
+        let hasRestoredTime = false;
+        let isSwappingPage = false;
+        let lightboxCloseTimer = null;
+
+        if (bgMusic) {
+            bgMusic.volume = 0.3;
+            bgMusic.muted = isMuted;
+        }
+        updateMusicImage();
+
+        function updateMusicImage() {
+            if (!musicImg) return;
+            if (isMuted) {
+                musicImg.src = isHovered ? IMG_MUTED_HOVER : IMG_MUTED;
+            } else {
+                musicImg.src = isHovered ? IMG_UNMUTED_HOVER : IMG_UNMUTED;
+            }
+        }
+
+        function restoreSavedTime() {
+            if (!bgMusic || hasRestoredTime) return;
+            const savedTime = parseFloat(sessionStorage.getItem("bgmTime"));
+            if (!Number.isNaN(savedTime) && savedTime > 0 && bgMusic.duration) {
+                bgMusic.currentTime = savedTime % bgMusic.duration;
+                hasRestoredTime = true;
+            } else if (!Number.isNaN(savedTime) && savedTime > 0) {
+                bgMusic.currentTime = savedTime;
+                hasRestoredTime = true;
+            }
+        }
+
+        function tryPlayMusic() {
+            if (!bgMusic) return;
+            if (!isMuted && bgMusic.paused) {
+                bgMusic.play().catch((err) => {
+                    console.log("Waiting for user interaction or checking audio:", err);
+                });
+            }
+        }
+
+        if (bgMusic) {
+            bgMusic.addEventListener("loadedmetadata", () => {
+                restoreSavedTime();
+                bgMusic.muted = isMuted;
+                updateMusicImage();
+                tryPlayMusic();
+            });
+
+            bgMusic.addEventListener("canplay", () => {
+                restoreSavedTime();
+                tryPlayMusic();
+            }, { once: true });
+
+            tryPlayMusic();
+        }
+
+        function unlockAudioOnce() {
+            restoreSavedTime();
+            tryPlayMusic();
+            document.removeEventListener("pointerdown", unlockAudioOnce);
+            document.removeEventListener("keydown", unlockAudioOnce);
+        }
+
+        document.addEventListener("pointerdown", unlockAudioOnce);
+        document.addEventListener("keydown", unlockAudioOnce);
+
+        if (musicBtn) {
+            musicBtn.addEventListener("click", (e) => {
+                e.stopPropagation();
+                isMuted = !isMuted;
+                if (bgMusic) bgMusic.muted = isMuted;
+                sessionStorage.setItem("bgmMuted", isMuted);
+
+                if (!isMuted) {
+                    tryPlayMusic();
+                }
+
+                updateMusicImage();
+            });
+
+            musicBtn.addEventListener("mouseenter", () => {
+                isHovered = true;
+                updateMusicImage();
+            });
+
+            musicBtn.addEventListener("mouseleave", () => {
+                isHovered = false;
+                updateMusicImage();
+            });
+        }
+
+        window.addEventListener("pagehide", () => {
+            if (!bgMusic) return;
+            sessionStorage.setItem("bgmTime", bgMusic.currentTime);
+            sessionStorage.setItem("bgmMuted", isMuted);
+        });
+
+        // LIGHTBOX / POPUP
+        const lightbox = document.getElementById("art-lightbox");
+        const lightboxImg = document.getElementById("lightbox-img");
+
+        function openLightbox(imgEl) {
+            if (!lightbox || !lightboxImg || !imgEl) return;
+            clearTimeout(lightboxCloseTimer);
+            lightboxImg.src = imgEl.currentSrc || imgEl.src;
+            lightboxImg.alt = imgEl.alt || "Enlarged artwork";
+            lightbox.classList.add("is-open");
+            lightbox.setAttribute("aria-hidden", "false");
+        }
+
+        function closeLightbox() {
+            if (!lightbox || !lightboxImg) return;
+            lightbox.classList.remove("is-open");
+            lightbox.setAttribute("aria-hidden", "true");
+            clearTimeout(lightboxCloseTimer);
+            lightboxCloseTimer = setTimeout(() => {
+                if (!lightbox.classList.contains("is-open")) {
+                    lightboxImg.src = "";
+                }
+            }, 220);
+        }
+
+        if (lightbox) {
+            lightbox.addEventListener("click", (e) => {
+                if (e.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+        }
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && lightbox && lightbox.classList.contains("is-open")) {
+                closeLightbox();
+            }
+        });
+
+        // MINI SLIDER (REUSES SMALLER BALLS + SMOOTH FADE)
+        function initMiniSliders() {
+            if (!mainContainer) return;
+
+            mainContainer.querySelectorAll(".mini-slider").forEach((slider) => {
+                const img = slider.querySelector(".mini-img");
+                const prev = slider.querySelector(".mini-prev");
+                const next = slider.querySelector(".mini-next");
+                const dotsWrap = slider.querySelector(".mini-dots");
+
+                let samples = [];
+                try {
+                    samples = JSON.parse(slider.dataset.samples || "[]");
+                } catch (err) {
+                    samples = [];
+                }
+
+                if (!img || !samples.length) return;
+
+                let index = 0;
+                let fadeTimer = null;
+                let swapToken = 0;
+                const balls = [];
+
+                function updateMiniBalls() {
+                    balls.forEach((ball, i) => {
+                        const isActive = i === index;
+                        const isHoveredBall = ball.matches(":hover") || ball.matches(":focus-visible");
+                        const ballImg = ball.querySelector(".mini-ball-img");
+
+                        ball.classList.toggle("is-active", isActive);
+                        if (ballImg) {
+                            ballImg.src = isActive || isHoveredBall ? "PINKBALL.png" : "WHITEBALL.png";
+                        }
+                    });
+                }
+
+                img.src = samples[0];
+                updateMiniBalls();
+
+                function renderSample(nextIndex) {
+                    const targetIndex = (nextIndex + samples.length) % samples.length;
+                    if (targetIndex === index) {
+                        updateMiniBalls();
+                        return;
+                    }
+
+                    index = targetIndex;
+                    const token = ++swapToken;
+                    updateMiniBalls();
+
+                    clearTimeout(fadeTimer);
+                    img.classList.add("is-fading");
+
+                    fadeTimer = setTimeout(async () => {
+                        const nextSrc = samples[index];
+                        const loader = new Image();
+                        loader.src = nextSrc;
+
+                        try {
+                            if (loader.decode) {
+                                await Promise.race([
+                                    loader.decode(),
+                                    new Promise((resolve) => setTimeout(resolve, 250))
+                                ]);
+                            }
+                        } catch (_) {}
+
+                        if (token !== swapToken) return;
+                        img.src = nextSrc;
+                        requestAnimationFrame(() => {
+                            if (token === swapToken) {
+                                img.classList.remove("is-fading");
+                            }
+                        });
+                    }, 120);
+                }
+
+                if (dotsWrap) {
+                    dotsWrap.innerHTML = "";
+                    samples.forEach((_, i) => {
+                        const ball = document.createElement("button");
+                        ball.type = "button";
+                        ball.className = "mini-ball";
+                        ball.setAttribute("aria-label", `Sample ${i + 1}`);
+
+                        const ballImg = document.createElement("img");
+                        ballImg.src = i === 0 ? "PINKBALL.png" : "WHITEBALL.png";
+                        ballImg.alt = "";
+                        ballImg.className = "mini-ball-img";
+
+                        ball.appendChild(ballImg);
+                        ball.addEventListener("click", (e) => {
+                            e.stopPropagation();
+                            renderSample(i);
+                        });
+                        ball.addEventListener("mouseenter", updateMiniBalls);
+                        ball.addEventListener("mouseleave", updateMiniBalls);
+                        ball.addEventListener("focus", updateMiniBalls);
+                        ball.addEventListener("blur", updateMiniBalls);
+
+                        dotsWrap.appendChild(ball);
+                        balls.push(ball);
+                    });
+                }
+
+                if (prev) {
+                    prev.addEventListener("click", (e) => {
+                        e.stopPropagation();
+                        renderSample(index - 1);
+                    });
+                }
+
+                if (next) {
+                    next.addEventListener("click", (e) => {
+                        e.stopPropagation();
+                        renderSample(index + 1);
+                    });
+                }
+
+                img.addEventListener("click", (e) => {
+                    e.stopPropagation();
+                    openLightbox(img);
+                });
+
+                updateMiniBalls();
+            });
+        }
+
+        // SUB-PAGES (.HTML)
+        function initProjectsSubpages() {
+            if (!mainContainer) return;
+
+            const subpages = mainContainer.querySelectorAll(".projects-subpage");
+            const prevBtn = mainContainer.querySelector(".subpage-prev");
+            const nextBtn = mainContainer.querySelector(".subpage-next");
+            const balls = mainContainer.querySelectorAll(".subpage-ball");
+            let currentSubpage = 0;
+            let isSwitchingSubpage = false;
+            let switchTimer = null;
+
+            function updateBalls() {
+                balls.forEach((ball, i) => {
+                    const isActive = i === currentSubpage;
+                    const isHoveredBall = ball.matches(":hover") || ball.matches(":focus-visible");
+                    const img = ball.querySelector(".ball-img");
+
+                    ball.classList.toggle("is-active", isActive);
+                    if (img) {
+                        img.src = isActive || isHoveredBall ? "PINKBALL.png" : "WHITEBALL.png";
+                    }
+                });
+            }
+
+            function showSubpage(index) {
+                const total = subpages.length > 0 ? subpages.length : balls.length;
+                const targetIndex = Math.max(0, Math.min(index, total - 1));
+
+                if (targetIndex === currentSubpage || isSwitchingSubpage) {
+                    updateBalls();
+                    return;
+                }
+
+                isSwitchingSubpage = true;
+                clearTimeout(switchTimer);
+
+                const outgoing = subpages[currentSubpage];
+                const incoming = subpages[targetIndex];
+                currentSubpage = targetIndex;
+
+                if (prevBtn) prevBtn.hidden = currentSubpage === 0;
+                if (nextBtn) nextBtn.hidden = currentSubpage >= total - 1;
+                updateBalls();
+
+                if (!subpages.length) {
+                    isSwitchingSubpage = false;
+                    return;
+                }
+
+                if (outgoing) {
+                    outgoing.classList.remove("is-active");
+                }
+
+                switchTimer = setTimeout(() => {
+                    subpages.forEach((page, i) => {
+                        if (i !== targetIndex) {
+                            page.classList.remove("is-visible", "is-active");
+                        }
+                    });
+
+                    if (incoming) {
+                        incoming.classList.add("is-visible");
+                        void incoming.offsetWidth;
+                        incoming.classList.add("is-active");
+                    }
+
+                    isSwitchingSubpage = false;
+                }, 180);
+            }
+
+            subpages.forEach((page, i) => {
+                const active = i === 0;
+                page.classList.toggle("is-visible", active);
+                page.classList.toggle("is-active", active);
+            });
+
+            if (prevBtn) prevBtn.hidden = true;
+            if (nextBtn) nextBtn.hidden = (subpages.length || balls.length) <= 1;
+            updateBalls();
+
+            if (prevBtn) {
+                prevBtn.addEventListener("click", () => showSubpage(currentSubpage - 1));
+            }
+            if (nextBtn) {
+                nextBtn.addEventListener("click", () => showSubpage(currentSubpage + 1));
+            }
+
+            balls.forEach((ball, i) => {
+                ball.addEventListener("click", () => {
+                    const target = ball.dataset.goto !== undefined ? Number(ball.dataset.goto) : i;
+                    showSubpage(target);
+                });
+                ball.addEventListener("mouseenter", updateBalls);
+                ball.addEventListener("mouseleave", updateBalls);
+                ball.addEventListener("focus", updateBalls);
+                ball.addEventListener("blur", updateBalls);
+            });
+
+            mainContainer.querySelectorAll(".portfolio-item, .project-media").forEach((item) => {
+                item.addEventListener("click", () => {
+                    openLightbox(item.querySelector("img"));
+                });
+            });
+
+            initMiniSliders();
+        }
+
+        // PAGE SWAP / LOADING ANIMATION
+        function updateActiveNav(targetPathname) {
+            const targetFile = (targetPathname.split("/").pop() || "index.html").toLowerCase();
+            document.querySelectorAll("nav a[href]").forEach((link) => {
+                const href = link.getAttribute("href") || "";
+                const linkFile = (href.split("/").pop() || "index.html").toLowerCase();
+                link.classList.toggle("active", linkFile === targetFile);
+            });
+        }
+
+        function revealPage() {
+            requestAnimationFrame(() => {
+                if (mainContainer) {
+                    mainContainer.style.transition = "opacity 0.22s ease, transform 0.22s ease";
+                    mainContainer.style.opacity = "1";
+                    mainContainer.style.transform = "translateY(0)";
+                }
+                document.body.classList.remove("page-leaving");
+                document.body.classList.add("page-loaded");
+            });
+        }
+
+        async function swapPage(targetUrl, pushHistory = true) {
+            if (!mainContainer || isSwappingPage) return;
+            isSwappingPage = true;
+
+            try {
+                if (bgMusic) {
+                    sessionStorage.setItem("bgmTime", bgMusic.currentTime);
+                    sessionStorage.setItem("bgmMuted", isMuted);
+                }
+
+                mainContainer.style.opacity = "0";
+                mainContainer.style.transform = "translateY(-4px)";
+
+                const [res] = await Promise.all([
+                    fetch(targetUrl.href),
+                    new Promise((resolve) => setTimeout(resolve, 200))
+                ]);
+
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+                const htmlText = await res.text();
+                const parser = new DOMParser();
+                const nextDoc = parser.parseFromString(htmlText, "text/html");
+                const nextMain = nextDoc.querySelector("main.container");
+
+                if (!nextMain) {
+                    window.location.href = targetUrl.href;
+                    return;
+                }
+
+                mainContainer.innerHTML = nextMain.innerHTML;
+                if (nextDoc.title) {
+                    document.title = nextDoc.title;
+                }
+
+                if (pushHistory) {
+                    history.pushState({ url: targetUrl.href }, "", targetUrl.href);
+                }
+
+                updateActiveNav(targetUrl.pathname);
+                initProjectsSubpages();
+
+                void mainContainer.offsetWidth;
+                mainContainer.style.opacity = "1";
+                mainContainer.style.transform = "translateY(0)";
+            } catch (err) {
+                window.location.href = targetUrl.href;
+            } finally {
+                isSwappingPage = false;
+            }
+        }
+
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", () => {
+                revealPage();
+                updateActiveNav(window.location.pathname);
+                initProjectsSubpages();
+            });
+        } else {
+            revealPage();
+            updateActiveNav(window.location.pathname);
+            initProjectsSubpages();
+        }
+
+        window.addEventListener("pageshow", revealPage);
+
+        document.addEventListener("click", (e) => {
+            const link = e.target.closest("a[href]");
+            if (!link) return;
+
+            const href = link.getAttribute("href");
+            if (
+                !href ||
+                href.startsWith("#") ||
+                href.startsWith("mailto:") ||
+                link.target === "_blank" ||
+                e.ctrlKey ||
+                e.metaKey ||
+                e.shiftKey ||
+                e.altKey
+            ) {
+                return;
+            }
+
+            const targetUrl = new URL(href, window.location.href);
+            if (targetUrl.origin !== window.location.origin) {
+                return;
+            }
+
+            if (targetUrl.pathname === window.location.pathname && targetUrl.search === window.location.search) {
+                return;
+            }
+
+            e.preventDefault();
+            swapPage(targetUrl, true);
+        });
+
+        window.addEventListener("popstate", () => {
+            swapPage(new URL(window.location.href), false);
+        });
+    </script>
+
+</body>
+</html>
